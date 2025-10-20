@@ -1,0 +1,37 @@
+########################################
+# Syntax Coloring Map RoboRush
+########################################
+
+########################################
+# Datatypes (KEYWORD1)
+########################################
+RoboRush	KEYWORD1	RoboRush
+########################################
+# Methods and Functions (KEYWORD2)
+########################################
+init 	KEYWORD3
+beep	KEYWORD2
+headlight	KEYWORD2
+taillight	KEYWORD2
+center	KEYWORD2
+left	KEYWORD2
+right	KEYWORD2
+halt	KEYWORD2
+forward	KEYWORD2
+backward	KEYWORD2
+readRule	KEYWORD2
+readRulA	KEYWORD2
+readLine	KEYWORD2
+readDist	KEYWORD2
+########################################
+# Constants (LITERAL1)
+########################################
+LED_ALL	LITERAL1
+LED_RIGHT	LITERAL1
+LED_LEFT	LITERAL1
+MAX_LIGHT	LITERAL1
+MED_LIGHT	LITERAL1
+MIN_LIGHT	LITERAL1
+OFF_LIGHT	LITERAL1
+HELM	LITERAL1
+VIEW	LITERAL1
